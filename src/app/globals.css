@@ -1,0 +1,292 @@
+@import "tailwindcss";
+
+/* Dark mode por classe (controlada pelo next-themes). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ===========================================================================
+   DESIGN TOKENS
+   Tema claro em :root, tema escuro em .dark.
+   =========================================================================== */
+:root {
+  --background: #f6f8fd;
+  --background-soft: #eef2fb;
+  --card: #ffffff;
+  --card-2: #f2f6fd;
+  --border: #dde5f2;
+  --border-strong: #c8d4e8;
+  --foreground: #0a1733;
+  --muted: #55648a;
+
+  --brand: #0057e5;
+  --brand-2: #3b86ff;
+  --accent: #7c4dff;
+  --brand-foreground: #ffffff;
+  --ring: #0066ff;
+
+  --shadow-color: 210deg 40% 50%;
+  --glow: 0 0 60px -12px rgba(0, 102, 255, 0.35);
+}
+
+.dark {
+  --background: #0a1733;
+  --background-soft: #0c1c40;
+  --card: #101f42;
+  --card-2: #16295a;
+  --border: #22345f;
+  --border-strong: #2f4677;
+  --foreground: #eef3ff;
+  --muted: #9db0d6;
+
+  --brand: #0066ff;
+  --brand-2: #4d8bff;
+  --accent: #986dff;
+  --brand-foreground: #06122e;
+  --ring: #4d8bff;
+
+  --shadow-color: 222deg 60% 3%;
+  --glow: 0 0 70px -10px rgba(0, 102, 255, 0.5);
+}
+
+/* ===========================================================================
+   TAILWIND THEME MAPPING (v4)
+   =========================================================================== */
+@theme inline {
+  --color-background: var(--background);
+  --color-background-soft: var(--background-soft);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-accent: var(--accent);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-epilogue), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-caret: caret 1s steps(1) infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-glow-pulse: glow-pulse 5s ease-in-out infinite;
+}
+
+/* ===========================================================================
+   BASE
+   =========================================================================== */
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--brand);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 999px;
+    border: 2px solid var(--background);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--brand);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+/* ===========================================================================
+   COMPONENT UTILITIES
+   =========================================================================== */
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 76rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+
+  @media (max-width: 640px) {
+    .container-page {
+      padding-inline: 1.25rem;
+    }
+  }
+
+  .text-gradient {
+    background-image: linear-gradient(115deg, var(--brand-2), var(--accent));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  .surface {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+  }
+
+  .surface-hover {
+    transition: border-color 0.4s ease, transform 0.4s ease,
+      box-shadow 0.4s ease, background-color 0.4s ease;
+  }
+
+  .surface-hover:hover {
+    border-color: var(--brand);
+    transform: translateY(-4px);
+  }
+
+  /* Glass no header */
+  .glass {
+    background-color: color-mix(in srgb, var(--background) 72%, transparent);
+    backdrop-filter: saturate(160%) blur(14px);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
+  }
+
+  /* Fundo com grade sutil */
+  .bg-grid {
+    background-image: linear-gradient(to right,
+        color-mix(in srgb, var(--muted) 14%, transparent) 1px,
+        transparent 1px),
+      linear-gradient(to bottom,
+        color-mix(in srgb, var(--muted) 14%, transparent) 1px,
+        transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brand-2);
+  }
+
+  /* Animação de revelação no scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s cubic-bezier(0.2, 0.65, 0.3, 1),
+      transform 0.7s cubic-bezier(0.2, 0.65, 0.3, 1);
+    will-change: opacity, transform;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+}
+
+/* ===========================================================================
+   KEYFRAMES
+   =========================================================================== */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes caret {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes glow-pulse {
+
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}

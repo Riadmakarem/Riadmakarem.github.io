@@ -147,6 +147,8 @@ export default async function LocaleLayout({
   return (
     <html
       lang={htmlLang[locale]}
+      dir="ltr"
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={epilogue.variable}
     >

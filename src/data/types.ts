@@ -21,6 +21,8 @@ export interface Experience {
   current?: boolean;
   /** Cor de destaque (hex) usada no card. */
   color?: string;
+  /** Link opcional para o site/produto ao vivo. */
+  href?: string;
 }
 
 /** Chave do ícone do serviço (mapeada para um ícone no componente Services). */
@@ -34,7 +36,13 @@ export interface Service {
 }
 
 /** Categorias usadas para filtrar/organizar projetos. */
-export type ProjectCategory = "web" | "design" | "app" | "branding";
+export type ProjectCategory =
+  | "web"
+  | "design"
+  | "app"
+  | "system"
+  | "automation"
+  | "branding";
 
 /** Um projeto do portfólio. */
 export interface Project {
@@ -60,12 +68,11 @@ export interface Project {
   year?: number;
 }
 
-/** Uma tecnologia/skill exibida na seção de conhecimentos. */
+/** Uma capacidade/solução que o Riad desenvolve (seção "Skills"). */
 export interface Skill {
-  name: string;
-  /** Cor da marca (hex) usada no ícone e no destaque. */
-  color: string;
-  /** Chave do ícone (mapeada para um SVG no componente Skills). */
+  /** Nome da capacidade, nos dois idiomas. */
+  name: Localized;
+  /** Chave do ícone lucide (mapeada no componente Skills). */
   icon: string;
   /** Descrição nos dois idiomas. */
   description: Localized;

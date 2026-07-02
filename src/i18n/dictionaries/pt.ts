@@ -60,6 +60,7 @@ export const pt = {
     title: "Experiência",
     current: "Atual",
     selectCompany: "Selecione uma empresa",
+    visitSite: "Ver site",
   },
 
   projects: {
@@ -71,6 +72,14 @@ export const pt = {
     allRepos: "Repositórios no GitHub",
     empty: "Novos projetos chegando em breve.",
     filterAll: "Todos",
+    categories: {
+      web: "Web",
+      design: "Design",
+      app: "App",
+      system: "Sistemas",
+      automation: "Automação",
+      branding: "Branding",
+    },
   },
 
   services: {
@@ -80,11 +89,12 @@ export const pt = {
   },
 
   skills: {
-    eyebrow: "Ferramentas",
-    title: "Skills",
-    subtitle: "Tecnologias que uso para transformar ideias em realidade.",
+    eyebrow: "Capacidades",
+    title: "O que eu construo",
+    subtitle:
+      "Soluções sob medida, do site institucional à automação com IA.",
     hint: "Passe o cursor (ou toque) em um card para ler mais.",
-    defaultDescription: "Selecione uma tecnologia para ver os detalhes.",
+    defaultDescription: "Selecione uma capacidade para ver os detalhes.",
   },
 
   contact: {

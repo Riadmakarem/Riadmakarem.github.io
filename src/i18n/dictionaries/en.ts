@@ -62,6 +62,7 @@ export const en: typeof pt = {
     title: "Experience",
     current: "Current",
     selectCompany: "Select a company",
+    visitSite: "Visit site",
   },
 
   projects: {
@@ -73,6 +74,14 @@ export const en: typeof pt = {
     allRepos: "GitHub repositories",
     empty: "New projects coming soon.",
     filterAll: "All",
+    categories: {
+      web: "Web",
+      design: "Design",
+      app: "App",
+      system: "Systems",
+      automation: "Automation",
+      branding: "Branding",
+    },
   },
 
   services: {
@@ -82,11 +91,11 @@ export const en: typeof pt = {
   },
 
   skills: {
-    eyebrow: "Toolbox",
-    title: "Skills",
-    subtitle: "Technologies I use to turn ideas into reality.",
+    eyebrow: "Capabilities",
+    title: "What I build",
+    subtitle: "Tailored solutions, from institutional websites to AI automation.",
     hint: "Hover (or tap) a card to read more.",
-    defaultDescription: "Select a technology to see the details.",
+    defaultDescription: "Select a capability to see the details.",
   },
 
   contact: {

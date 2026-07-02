@@ -1,71 +1,72 @@
 import type { Skill } from "./types";
 
 /**
- * Tecnologias exibidas na seção "Skills".
- * `icon` é a chave mapeada para um SVG em src/components/icons/SkillIcons.tsx.
+ * Capacidades / soluções que o Riad desenvolve (seção "Skills").
+ * `icon` é a chave de um ícone lucide, mapeado em src/components/sections/Skills.tsx.
  */
 export const skills: Skill[] = [
   {
-    name: "HTML",
-    icon: "html",
-    color: "#E44D26",
+    icon: "globe",
+    name: { pt: "Sites & Landing Pages", en: "Websites & Landing Pages" },
     description: {
-      pt: "Linguagem de marcação para estruturar e organizar o conteúdo de páginas web.",
-      en: "Markup language to structure and organize the content of web pages.",
+      pt: "Sites institucionais e landing pages rápidas, responsivas e feitas para converter.",
+      en: "Fast, responsive institutional websites and landing pages built to convert.",
     },
   },
   {
-    name: "CSS",
-    icon: "css",
-    color: "#2965F1",
+    icon: "layout-dashboard",
+    name: { pt: "Sistemas de Gestão", en: "Management Systems" },
     description: {
-      pt: "Linguagem de estilo para definir a aparência e o layout de páginas web.",
-      en: "Style language to define the appearance and layout of web pages.",
+      pt: "Sistemas web completos com dashboards, relatórios e controle de permissões por perfil.",
+      en: "Complete web systems with dashboards, reports and role-based access control.",
     },
   },
   {
-    name: "JavaScript",
-    icon: "javascript",
-    color: "#F7DF1E",
+    icon: "users",
+    name: { pt: "CRM & Vendas", en: "CRM & Sales" },
     description: {
-      pt: "Linguagem de programação para criar interatividade e dinamismo em páginas web.",
-      en: "Programming language to add interactivity and dynamism to web pages.",
+      pt: "CRM comercial com gestão de leads, funil de vendas, follow-ups e métricas.",
+      en: "Sales CRM with lead management, sales funnels, follow-ups and metrics.",
     },
   },
   {
-    name: "Python",
-    icon: "python",
-    color: "#3776AB",
+    icon: "sparkles",
+    name: { pt: "Soluções com IA", en: "AI Solutions" },
     description: {
-      pt: "Linguagem versátil para desenvolvimento web, automação e ciência de dados.",
-      en: "Versatile language for web development, automation and data science.",
+      pt: "Automação e recursos inteligentes com IA, como geração de conteúdo e trilhas adaptativas.",
+      en: "AI-powered automation and intelligent features, such as content generation and adaptive learning paths.",
     },
   },
   {
-    name: "Flutter",
-    icon: "flutter",
-    color: "#02569B",
+    icon: "bot",
+    name: { pt: "Chatbots & Automação", en: "Chatbots & Automation" },
     description: {
-      pt: "Framework do Google para desenvolvimento de aplicativos nativos multiplataforma.",
-      en: "Google's framework for building natively compiled cross-platform apps.",
+      pt: "Chatbots no WhatsApp para atendimento automático e captura de leads.",
+      en: "WhatsApp chatbots for automated support and lead capture.",
     },
   },
   {
-    name: "Dart",
-    icon: "dart",
-    color: "#0175C2",
+    icon: "scan-line",
+    name: { pt: "Controle de Acesso", en: "Access Control" },
     description: {
-      pt: "Linguagem de programação criada pelo Google, usada principalmente com Flutter.",
-      en: "Programming language created by Google, mainly used with Flutter.",
+      pt: "Controle de acesso automatizado por catracas, com registro e histórico de movimentação.",
+      en: "Automated turnstile access control, with entry logging and movement history.",
     },
   },
   {
-    name: "Node.js",
-    icon: "nodejs",
-    color: "#339933",
+    icon: "package",
+    name: { pt: "Estoque & Entregas", en: "Inventory & Delivery" },
     description: {
-      pt: "Runtime JavaScript para desenvolvimento de aplicações server-side e APIs.",
-      en: "JavaScript runtime for building server-side applications and APIs.",
+      pt: "Controle de estoque em tempo real, gestão de pedidos e logística de entrega.",
+      en: "Real-time inventory control, order management and delivery logistics.",
+    },
+  },
+  {
+    icon: "pen-tool",
+    name: { pt: "UX / UI Design", en: "UX / UI Design" },
+    description: {
+      pt: "Interfaces intuitivas, modernas e acessíveis, com foco na experiência do usuário.",
+      en: "Intuitive, modern and accessible interfaces focused on user experience.",
     },
   },
 ];

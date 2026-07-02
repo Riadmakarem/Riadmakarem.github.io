@@ -57,7 +57,9 @@ export function Projects({
                   const label =
                     cat === "all"
                       ? dict.projects.filterAll
-                      : cat.charAt(0).toUpperCase() + cat.slice(1);
+                      : dict.projects.categories[
+                      cat as keyof typeof dict.projects.categories
+                      ];
                   return (
                     <button
                       key={cat}
@@ -132,7 +134,7 @@ function ProjectCard({
           </div>
         )}
         <span className="absolute left-3 top-3 rounded-full bg-background/80 px-3 py-1 text-xs font-medium capitalize text-muted backdrop-blur">
-          {project.category}
+          {dict.projects.categories[project.category]}
         </span>
       </div>
 

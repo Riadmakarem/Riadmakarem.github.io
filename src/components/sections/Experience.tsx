@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ExternalLink } from "lucide-react";
 
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -40,11 +41,10 @@ export function Experience({
                   aria-selected={isActive}
                   type="button"
                   onClick={() => setActive(index)}
-                  className={`shrink-0 rounded-xl border-l-2 px-5 py-4 text-left transition-colors lg:shrink ${
-                    isActive
-                      ? "border-brand bg-background text-foreground"
-                      : "border-transparent text-muted hover:bg-background/60 hover:text-foreground"
-                  }`}
+                  className={`shrink-0 rounded-xl border-l-2 px-5 py-4 text-left transition-colors lg:shrink ${isActive
+                    ? "border-brand bg-background text-foreground"
+                    : "border-transparent text-muted hover:bg-background/60 hover:text-foreground"
+                    }`}
                   style={isActive ? { borderColor: exp.color } : undefined}
                 >
                   <span className="block font-semibold">{exp.company}</span>
@@ -75,6 +75,17 @@ export function Experience({
               <p className="leading-relaxed text-muted">
                 {current.description[locale]}
               </p>
+              {current.href ? (
+                <a
+                  href={current.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-brand-2 transition-colors hover:text-brand"
+                >
+                  {dict.experience.visitSite}
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              ) : null}
             </div>
           </Reveal>
         </div>

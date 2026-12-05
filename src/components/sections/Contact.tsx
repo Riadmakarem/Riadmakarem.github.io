@@ -9,7 +9,7 @@ export function Contact({ locale, dict }: { locale: Locale; dict: Dictionary }) 
   const message =
     locale === "pt"
       ? "Olá Riad! Vamos conversar sobre um projeto?"
-      : "Hi Riad! Let's talk about a project?";
+      : "Hi Riad! I'd like to discuss a project with you.";
   const href = whatsappUrl(message);
 
   return (

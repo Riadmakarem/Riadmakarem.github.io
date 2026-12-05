@@ -10,7 +10,7 @@ export const skills: Skill[] = [
     name: { pt: "Sites & Landing Pages", en: "Websites & Landing Pages" },
     description: {
       pt: "Sites institucionais e landing pages rápidas, responsivas e feitas para converter.",
-      en: "Fast, responsive institutional websites and landing pages built to convert.",
+      en: "Fast, responsive business websites and landing pages designed to convert.",
     },
   },
   {
@@ -18,7 +18,7 @@ export const skills: Skill[] = [
     name: { pt: "Sistemas de Gestão", en: "Management Systems" },
     description: {
       pt: "Sistemas web completos com dashboards, relatórios e controle de permissões por perfil.",
-      en: "Complete web systems with dashboards, reports and role-based access control.",
+      en: "Comprehensive web applications with dashboards, reporting, and role-based access control.",
     },
   },
   {
@@ -26,7 +26,7 @@ export const skills: Skill[] = [
     name: { pt: "CRM & Vendas", en: "CRM & Sales" },
     description: {
       pt: "CRM comercial com gestão de leads, funil de vendas, follow-ups e métricas.",
-      en: "Sales CRM with lead management, sales funnels, follow-ups and metrics.",
+      en: "Sales CRM with lead management, pipeline tracking, follow-ups, and performance metrics.",
     },
   },
   {
@@ -42,7 +42,7 @@ export const skills: Skill[] = [
     name: { pt: "Chatbots & Automação", en: "Chatbots & Automation" },
     description: {
       pt: "Chatbots no WhatsApp para atendimento automático e captura de leads.",
-      en: "WhatsApp chatbots for automated support and lead capture.",
+      en: "WhatsApp chatbots for automated customer support and lead capture.",
     },
   },
   {
@@ -50,7 +50,7 @@ export const skills: Skill[] = [
     name: { pt: "Controle de Acesso", en: "Access Control" },
     description: {
       pt: "Controle de acesso automatizado por catracas, com registro e histórico de movimentação.",
-      en: "Automated turnstile access control, with entry logging and movement history.",
+      en: "Automated turnstile access control with entry logs and a complete access history.",
     },
   },
   {
@@ -58,7 +58,7 @@ export const skills: Skill[] = [
     name: { pt: "Estoque & Entregas", en: "Inventory & Delivery" },
     description: {
       pt: "Controle de estoque em tempo real, gestão de pedidos e logística de entrega.",
-      en: "Real-time inventory control, order management and delivery logistics.",
+      en: "Real-time inventory tracking, order management, and delivery logistics.",
     },
   },
   {
@@ -66,7 +66,7 @@ export const skills: Skill[] = [
     name: { pt: "UX / UI Design", en: "UX / UI Design" },
     description: {
       pt: "Interfaces intuitivas, modernas e acessíveis, com foco na experiência do usuário.",
-      en: "Intuitive, modern and accessible interfaces focused on user experience.",
+      en: "Modern, intuitive, and accessible interfaces designed with a strong focus on user experience.",
     },
   },
 ];

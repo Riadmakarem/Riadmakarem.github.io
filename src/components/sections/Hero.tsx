@@ -12,7 +12,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const message =
     locale === "pt"
       ? "Olá Riad! Vi seu portfólio e gostaria de conversar sobre um projeto."
-      : "Hi Riad! I saw your portfolio and I'd like to talk about a project.";
+      : "Hi Riad! I came across your portfolio and would like to discuss a project.";
   const contactHref = whatsappUrl(message);
   const avatarAlt =
     locale === "pt"

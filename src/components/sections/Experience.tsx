@@ -36,7 +36,7 @@ export function Experience({
               const isActive = index === active;
               return (
                 <button
-                  key={exp.company}
+                  key={exp.company.en}
                   role="tab"
                   aria-selected={isActive}
                   type="button"
@@ -47,7 +47,7 @@ export function Experience({
                     }`}
                   style={isActive ? { borderColor: exp.color } : undefined}
                 >
-                  <span className="block font-semibold">{exp.company}</span>
+                  <span className="block font-semibold">{exp.company[locale]}</span>
                   <span className="text-sm text-muted">{exp.period[locale]}</span>
                 </button>
               );
@@ -69,7 +69,7 @@ export function Experience({
                 className="text-lg font-medium"
                 style={{ color: current.color }}
               >
-                {current.company}
+                {current.company[locale]}
               </p>
               <p className="text-sm text-muted">{current.period[locale]}</p>
               <p className="leading-relaxed text-muted">

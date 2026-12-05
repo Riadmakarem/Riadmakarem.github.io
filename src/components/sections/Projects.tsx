@@ -121,7 +121,7 @@ function ProjectCard({
         {project.image ? (
           <Image
             src={project.image}
-            alt={project.title}
+            alt={project.title[locale]}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -129,7 +129,7 @@ function ProjectCard({
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand/25 via-background to-accent/25">
             <span className="font-mono text-5xl font-bold text-brand-2/70">
-              {project.title.charAt(0)}
+              {project.title[locale].charAt(0)}
             </span>
           </div>
         )}
@@ -140,7 +140,7 @@ function ProjectCard({
 
       <div className="flex flex-1 flex-col gap-3 p-6">
         <div className="flex items-center justify-between gap-2">
-          <h3 className="text-xl font-semibold">{project.title}</h3>
+          <h3 className="text-xl font-semibold">{project.title[locale]}</h3>
           {project.year ? (
             <span className="text-sm text-muted">{project.year}</span>
           ) : null}

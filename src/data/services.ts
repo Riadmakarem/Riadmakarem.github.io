@@ -10,7 +10,7 @@ export const services: Service[] = [
     },
     description: {
       pt: "Desenho interfaces claras, objetivas e intuitivas, pensadas para a melhor experiência do usuário.",
-      en: "I design clear, objective and intuitive interfaces, crafted for the best user experience.",
+      en: "I design clear, intuitive interfaces with a strong focus on usability and user experience.",
     },
   },
   {
@@ -21,7 +21,7 @@ export const services: Service[] = [
     },
     description: {
       pt: "Desenvolvo sites profissionais, blogs, SaaS, landing pages, e-commerce e outras aplicações web performáticas.",
-      en: "I build professional websites, blogs, SaaS, landing pages, e-commerce and other high-performance web apps.",
+      en: "I build high-performance websites and web applications, including corporate websites, blogs, SaaS platforms, landing pages, and e-commerce stores.",
     },
   },
   {
@@ -32,7 +32,7 @@ export const services: Service[] = [
     },
     description: {
       pt: "Crio interações e animações entre elementos que transmitem modernidade e prendem a atenção do usuário.",
-      en: "I create interactions and animations that convey a modern feel and capture the user's attention.",
+      en: "I create interactions and animations that give digital products a modern feel and keep users engaged.",
     },
   },
 ];

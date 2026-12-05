@@ -8,7 +8,7 @@ export const en: typeof pt = {
   meta: {
     title: "Riad Makarem — Full Stack Developer & UX Designer",
     description:
-      "Full Stack Developer and UX Designer. I build modern, fast and accessible interfaces, blending design and code to elevate your product.",
+      "Full Stack Developer and UX Designer creating modern, fast, and accessible digital experiences through thoughtful design and well-crafted code.",
     ogAlt: "Riad Makarem — Full Stack Developer & UX Designer",
   },
 
@@ -36,10 +36,10 @@ export const en: typeof pt = {
   hero: {
     badge: "Available for new projects",
     titleLead: "Turning ideas into",
-    titleHighlight: "unique digital",
+    titleHighlight: "meaningful digital",
     titleTail: "experiences",
     subtitle:
-      "A blend of design, front-end development and product thinking to make your business stand out.",
+      "I bring together design, development, and product thinking to create digital experiences that help your business stand out.",
     ctaPrimary: "Let's talk",
     ctaSecondary: "View projects",
     scroll: "Scroll to explore",
@@ -50,28 +50,28 @@ export const en: typeof pt = {
     title: "Riad Makarem",
     role: "Full Stack Developer & UX Designer",
     paragraphs: [
-      "I'm the co-founder of ChronoKairo, a tech startup, and I work as a freelance Full Stack Developer and UX Designer. I build modern, high-quality interfaces with a focus on performance, animation and responsiveness.",
-      "I'm passionate about crafting digital experiences that delight users. I'm always learning — including AI automation — to save time and deliver more quality on every project.",
+      "I'm a co-founder of ChronoKairo, a technology startup, and also work as an independent full-stack developer and UX designer. I build modern, high-quality interfaces with a strong focus on performance, purposeful animation, and responsive design.",
+      "I'm passionate about crafting intuitive, engaging digital experiences. I continuously expand my skills, including AI automation, to work more efficiently and deliver higher-quality results on every project.",
     ],
     followMe: "Follow me",
     location: "Brazil",
   },
 
   experience: {
-    eyebrow: "Journey",
+    eyebrow: "Professional Journey",
     title: "Experience",
     current: "Current",
     selectCompany: "Select a company",
-    visitSite: "Visit site",
+    visitSite: "Visit website",
   },
 
   projects: {
     eyebrow: "Portfolio",
     title: "Projects",
-    subtitle: "A selection of recent work in design and development.",
+    subtitle: "A selection of recent projects across design and development.",
     viewProject: "View project",
     viewCode: "View code",
-    allRepos: "GitHub repositories",
+    allRepos: "View my GitHub repositories",
     empty: "New projects coming soon.",
     filterAll: "All",
     categories: {
@@ -87,29 +87,29 @@ export const en: typeof pt = {
   services: {
     eyebrow: "What I do",
     title: "Services",
-    subtitle: "From concept to final product, with care for every detail.",
+    subtitle: "From concept to launch, with careful attention to every detail.",
   },
 
   skills: {
     eyebrow: "Capabilities",
     title: "What I build",
-    subtitle: "Tailored solutions, from institutional websites to AI automation.",
-    hint: "Hover (or tap) a card to read more.",
-    defaultDescription: "Select a capability to see the details.",
+    subtitle: "Custom solutions, from business websites to AI-powered automation.",
+    hint: "Hover over or tap a card to learn more.",
+    defaultDescription: "Select a capability to view details.",
   },
 
   contact: {
     eyebrow: "Contact",
     title: "Let's build something together",
     subtitle:
-      "Got a project in mind or an idea to bring to life? Reach out — I'd love to hear about it.",
-    cta: "Message on WhatsApp",
+      "Have a project in mind or an idea you'd like to bring to life? Get in touch—I'd love to hear about it.",
+    cta: "Message me on WhatsApp",
   },
 
   footer: {
-    tagline: "Design and code for experiences that delight.",
+    tagline: "Thoughtful design and clean code for digital experiences that delight.",
     rights: "All rights reserved.",
-    builtWith: "Built with Next.js and lots of coffee.",
+    builtWith: "Built with Next.js and fueled by coffee.",
     sections: "Sections",
     social: "Social",
   },

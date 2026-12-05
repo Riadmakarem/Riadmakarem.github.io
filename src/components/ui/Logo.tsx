@@ -1,9 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 
-/**
- * Logo em texto ("riad </>") — adapta-se aos dois temas sem depender de imagem.
- */
+/** Logo da RIADCODE, compartilhada entre cabeçalho e rodapé. */
 export function Logo({
   locale,
   className,
@@ -14,13 +13,17 @@ export function Logo({
   return (
     <Link
       href={`/${locale}/`}
-      aria-label="riad — home"
-      className={`group inline-flex items-baseline gap-0.5 text-2xl font-extrabold tracking-tight ${className ?? ""}`}
+      aria-label="riadcode — home"
+      className={`inline-flex items-center ${className ?? ""}`}
     >
-      <span className="text-foreground">riad</span>
-      <span className="font-mono text-brand-2 transition-transform duration-300 group-hover:translate-x-0.5">
-        &lt;/&gt;
-      </span>
+      <Image
+        src="/images/riadcode-logo.webp"
+        alt="riadcode"
+        width={720}
+        height={204}
+        priority
+        className="h-10 w-auto sm:h-11"
+      />
     </Link>
   );
 }

@@ -9,8 +9,8 @@ export interface SocialLink {
 
 /** Um item da linha do tempo de experiência profissional. */
 export interface Experience {
-  /** Nome da empresa (usado também como rótulo do seletor). */
-  company: string;
+  /** Nome da empresa ou projeto, nos dois idiomas. */
+  company: Localized;
   /** Cargo/função. */
   role: Localized;
   /** Período, ex: "Jul 2025 — Presente". */
@@ -48,8 +48,8 @@ export type ProjectCategory =
 export interface Project {
   /** Identificador único e estável (usado em chaves/URLs). */
   slug: string;
-  /** Título exibido. */
-  title: string;
+  /** Título exibido, nos dois idiomas. */
+  title: Localized;
   /** Descrição curta nos dois idiomas. */
   description: Localized;
   /** Categoria principal. */
